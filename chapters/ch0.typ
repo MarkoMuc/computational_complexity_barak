@@ -17,7 +17,9 @@
 
 #set math.equation(numbering: "(1)")
 
-=== Standard notation
+== Chapter 0: Notational conventions
+
+#strong[Standard notation]
 
 The following are some notations we will use with numerals:
 - If $n>1$ then $[n]$ will denote the set ${1,...,n}$.
@@ -26,7 +28,7 @@ The following are some notations we will use with numerals:
   some number $N$ such that $P(n)$ holds for $n > N$, e.g. $2^n > 100n^2$ for sufficiently large $n$).
 - If $u$ is a vector (or a string) then $u_i$ denotes the $i$-th symbol/coordinate of $u$.
 
-=== Strings
+#strong[Strings]
 
 A string over a finite alphabet $S$ is a finite ordered tuple of elements from $S$.
 For any integer $n >= 0$, we denote $S^n$ the set of length-$n$ strings over $S$,
@@ -40,7 +42,7 @@ where the first elements of the tuple are from $x$ followed by the elements from
 If $x$ is a string and $k>=1 in NN$, then $x^k$ denotes the concatenation of $k$ copies of $x$.
 The length of a string is denoted as $|x|$.
 
-=== Additional notation
+#strong[Additional notation]
 
 If $S$ is a distribution then we use $x in_R S$ to say that $x$ is a random variable that is distributed according to $S$.
 If $S$ is a set then this denotes that $x$ is distributed uniformly over the members of $S$.
@@ -53,12 +55,12 @@ The inner product of two $n$-dimensional real or complex vectors $u,v$ is denote
 
 For any object $x$, we use $corner.l.b x corner.r.b$ to denote the representation of $x$ as a string.
 
-== Representing objects as strings
+=== Representing objects as strings
 
 The basic computational task considered in this book is #emph[computing a function].
 In fact we will typically restrict ourselves to functions whose inputs and outputs are finite #emph[strings of bits].
 
-=== Representation
+#strong[Representation]
 
 Considering only functions that operate on bit strings is not a real restriction since simple encodings
 can be used to #emph[represent] general objects (integers, graphs, vectors, matrices),
@@ -69,7 +71,7 @@ We will typically avoid dealing explicitly with such low-level issues of represe
 $corner.b.l x corner.b.r$ to denote some canonical (and unspecified) binary representation of the object $x$.
 Often we will drop $corner.b.l space corner.b.r$ and simply use $x$ to denote both the object and its representation.
 
-=== Representing pairs and tuples
+#strong[Representing pairs and tuples]
 
 We use the notation $chevron x,y chevron.r$ to denote the ordered pair consisting of $x$ and $y$.
 A canonical representation for $chevron x,y chevron.r$ can be easily obtained from the representation of $x$ and $y$.
@@ -82,7 +84,7 @@ To reduce notional clutter we instead of $corner.b.l chevron x,y chevron.r corne
 to denote not only the pair consisting of $x$ and $y$ but also the representation of this part is a binary string.
 Similarly for $n$-tuples.
 
-=== Computing functions with nonstring inputs or outputs
+#[Computing functions with nonstring inputs or outputs]
 
 With the idea representation we can talk about computing functions whose inputs are not strings.
 In these cases we implicitly define any function $f$ whose domain and range are not strings with the function
@@ -110,7 +112,7 @@ $g: {0,1}^* -> {0,1}^*$ that given a representation of an object $x$ as input, o
 Using the representation of pairs and tuples enables us to talk about computing functions that have more than one
 output or input.
 
-== Decision problems/languages
+=== Decision problems/languages
 
 An important special case of functions mapping strings to strings is the case of #emph[Boolean functions],
 whose output is a single bit.
@@ -120,7 +122,7 @@ call such sets #emph[languages] or #emph[decision problems].
 We identify the computational problem of computing $f$ (i.e., given $x$ compute $f(x)$) with the problem
 of deciding the language $L_f$, i.e., given $x$ decide whether $x in L_f$.
 
-== BIG-OH Notation
+=== BIG-OH Notation
 
 Computational efficiency of an algorithm will be measured as the number of basic operations it
 performs as #emph[a function of its input length].
@@ -175,7 +177,7 @@ and similarly for $o, Omega, omega, Theta$.
 
 #pagebreak()
 
-== Exercises
+=== Exercises
 
 1. For each of the following pairs of functions $f,g$ determine whether $f=o(g), g=o(f)$ or $f=Theta(g)$.
   If $f = o(g)$ then find the first number $n$ such that $f(n) < g(n)$.
