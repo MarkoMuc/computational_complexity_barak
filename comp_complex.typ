@@ -58,5 +58,9 @@
 = Part one: Basic complexity classes
 
 #include "./chapters/p1_ch1.typ"
+#pagebreak()
 #include "./chapters/p1_ch2.typ"
+#pagebreak()
 #include "./chapters/p1_ch3.typ"
+#pagebreak()
+#include "./chapters/p1_ch4.typ"
