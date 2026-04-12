@@ -59,3 +59,4 @@
 
 #include "./chapters/p1_ch1.typ"
 #include "./chapters/p1_ch2.typ"
+#include "./chapters/p1_ch3.typ"
