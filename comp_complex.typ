@@ -23,8 +23,13 @@
     let page-num = here().page()
     let is-even = calc.even(page-num)
 
-    let level1 = query(selector(heading.where(level: 1))).find(h => h.location().page() <= page-num)
-    let level2 = query(selector(heading.where(level: 2))).find(h => h.location().page() <= page-num)
+    let level1 = query(selector(heading.where(level: 1)))
+      .rev()
+      .find(h => h.location().page() <= page-num)
+
+    let level2 = query(selector(heading.where(level: 2)))
+      .rev()
+      .find(h => h.location().page() <= page-num)
 
     let heading-text = if level2 != none { level2.body } else if level1 != none { level1.body } else { "" }
 
@@ -44,8 +49,13 @@
 
 #pagebreak()
 
-= Notational conventions
+= Introduction
 
 #include "./chapters/ch0.typ"
 
+#pagebreak()
 
+= Part one: Basic complexity classes
+
+#include "./chapters/p1_ch1.typ"
+#include "./chapters/p1_ch2.typ"
