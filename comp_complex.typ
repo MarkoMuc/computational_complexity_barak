@@ -64,3 +64,5 @@
 #include "./chapters/p1_ch3.typ"
 #pagebreak()
 #include "./chapters/p1_ch4.typ"
+#pagebreak()
+#include "./chapters/p1_ch5.typ"
