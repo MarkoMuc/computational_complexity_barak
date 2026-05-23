@@ -304,7 +304,7 @@ Now lets restrict to a *single read write tape*, this at most squares the runnin
 
   A machine with this property is *oblivious*, and the fact that every TM can be simulated by an oblivious TM
   will simplify some proofs later on.
-]
+]<p1c1_r1>
 
 #claim([Bidirectional (infinite) Turing machine])[
   Define a bidirectional TM to be a TM whose tapes are infinite in both directions.
