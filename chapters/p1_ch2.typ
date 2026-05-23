@@ -196,7 +196,7 @@ This can be viewed as evidence that it cannot be decided in polynomial time.
 
   We say that $L'$ is *NP*-hard if $L<=_p L'$ for every $L in$ *NP*.
   We say that $L'$ is *NP*-complete if $L'$ is *NP*-hard and $L' in$ *NP*.
-]
+]<p1c2_d5>
 
 #figure(
   image(
@@ -560,7 +560,7 @@ Is it worth to study classes involving exponential running times?
   We prove the contra positive:
   Assuming P = NP, we show that EXP = NEXP.
   Suppose $L in "NTIME"(2^n^c)$ and NDTM $M$ decides it.
-  WE claim that then the language $ L_"pad" = {chevron x, 1^2^(|x|)^c chevron.r : x in L} $
+  We claim that then the language $ L_"pad" = {chevron x, 1^2^(|x|)^c chevron.r : x in L} $
   is in NP.
 
   Here is an NDTM for $L_"pad"$: Given $y$,

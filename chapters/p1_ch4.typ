@@ -77,7 +77,7 @@ computation.
   suitable constant $c$.
 ]
 
-==== Configuration graphs
+==== Configuration graphs <p1c4_s1_1>
 
 To prove @c4_t1 we use the notion of a *configuration graph* of a Turing machine.
 Let $M$ be a (D or ND)TM.
@@ -186,7 +186,7 @@ Surprisingly restricting the graph to undirected paths results in PATH $in$ L.
 The proof is analogous to the proof of the Time Hierarchy Theorem except that one can have a universal TM using
 only a constant factor of space overhead, and hence we don't need the logarithmic term of the theorem.
 
-=== PSPACE completeness
+=== PSPACE completeness <p1c4_s2>
 
 We do not know if *P* = *PSPACE*.
 Indeed, since $#strong[NP] subset.eq #strong[PSPACE], #strong[P] = #strong[PSPACE]$ implies *P* = *NP*.
