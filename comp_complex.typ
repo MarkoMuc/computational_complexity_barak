@@ -68,3 +68,7 @@
 #include "./chapters/p1_ch5.typ"
 #pagebreak()
 #include "./chapters/p1_ch6.typ"
+
+= Extra:
+#pagebreak()
+#include "./extra/prob_theory101.typ"
